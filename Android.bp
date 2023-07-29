@@ -276,6 +276,7 @@ android_app {
         "volley",
         "zxing-core-1.7",
         "org.lineageos.lib.phone",
+        "androidx.annotation_annotation",
     ],
     libs: [
         "auto_value_annotations",
