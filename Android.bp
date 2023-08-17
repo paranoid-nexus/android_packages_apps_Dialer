@@ -317,7 +317,6 @@ java_library_host {
         "java/com/android/dialer/inject/DialerVariant.java",
         "java/com/android/dialer/inject/HasRootComponent.java",
         "java/com/android/dialer/inject/IncludeInDialerRoot.java",
-        "java/com/android/dialer/inject/InstallIn.java",
         "java/com/android/dialer/inject/RootComponentGeneratorMetadata.java",
     ],
     static_libs: [
